@@ -1,4 +1,4 @@
-# Step 01 Notes: Hello World Remote MCP Server
+# Step 01 Notes: Hello World Remote MCP Server.
 
 **Live MCP URL:** https://learn-mcp-step-01.muhammadhuzaifa.workers.dev/mcp
 
