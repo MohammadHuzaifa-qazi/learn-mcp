@@ -1,0 +1,2 @@
+# Step 03 uses Cloudflare Workers KV (bound in wrangler.jsonc) and requires no
+# runtime secrets yet. Auth secrets are introduced in Step 04.
