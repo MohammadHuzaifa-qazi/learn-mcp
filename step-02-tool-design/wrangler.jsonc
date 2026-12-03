@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // One Worker per step, so earlier steps stay live while they are graded.
+  "name": "learn-mcp-step-02",
+  "main": "src/index.ts",
+  // The day this step was created. Node.js compatibility is on by default
+  // for dates from 2026-08-04, so no nodejs_compat flag is needed.
+  "compatibility_date": "2026-12-02",
+  // Publish on <name>.<subdomain>.workers.dev so Claude and ChatGPT can reach /mcp.
+  "workers_dev": true,
+  // Shared key-value storage for Stockroom account notes across all Worker copies.
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "617b47efbd7442afa9fce16edee67b37"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
