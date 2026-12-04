@@ -1,0 +1,6 @@
+# Copy this file to `.dev.vars` (which is git-ignored) for local development.
+# Generate a strong random secret (32+ characters), e.g.:
+#   node -e "console.log(require('node:crypto').randomBytes(32).toString('base64url'))"
+BETTER_AUTH_SECRET=replace-with-at-least-32-random-characters
+# Public origin of this Worker (`http://127.0.0.1:8787` during `npm run dev`).
+BETTER_AUTH_URL=http://127.0.0.1:8787
