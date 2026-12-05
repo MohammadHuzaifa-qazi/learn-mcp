@@ -1,0 +1,11 @@
+# Copy this file to `.dev.vars` (which is git-ignored) for local development.
+# Generate a strong random secret (32+ characters), e.g.:
+#   node -e "console.log(require('node:crypto').randomBytes(32).toString('base64url'))"
+BETTER_AUTH_SECRET=replace-with-at-least-32-random-characters
+# Public origin of this Worker (`http://127.0.0.1:8787` during `npm run dev`).
+BETTER_AUTH_URL=http://127.0.0.1:8787
+# Direct Neon Postgres connection string for your `step-05-dev` branch (never commit real credentials).
+DATABASE_URL=postgresql://neondb_owner:replace-with-password@ep-example-123456.ap-southeast-1.aws.neon.tech/neondb?sslmode=require
+# Optional: Neon `step-05` production branch URL used only by `npm run db:migrate -- --prod` and `npm run db:seed -- --prod --org <org_id>`.
+# Production Worker secrets are uploaded via `npx wrangler secret put DATABASE_URL` and `npx wrangler secret put BETTER_AUTH_SECRET`.
+# PROD_DATABASE_URL=postgresql://neondb_owner:replace-with-password@ep-prod-example-123456.ap-southeast-1.aws.neon.tech/neondb?sslmode=require
